@@ -1,0 +1,33 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "precision": "fp32",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "python": "3.12.16",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads": 4,
+  "os": "Linux",
+  "attention": "sdpa",
+  "digits": [
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "shared_prefix_tokens": 172,
+  "batch": 1,
+  "warmups": 3,
+  "items": 100,
+  "quantized_linear_layers": 0,
+  "load_seconds": 1.981,
+  "conversion_seconds": 0.0,
+  "loop_seconds": 36.237,
+  "peak_rss_mib": 2415.71,
+  "median_rss_mib": 1768.39,
+  "median_ms": 337.6179,
+  "diagnostic": "reverse-options",
+  "base_input_sha256": "0e48417a131022eb5d08559191590b770c4755ab2c5ffc9a511e0a589c1c2352",
+  "prompt_prefix_sha256": "4805117858a02bcd7949bf505cc7201ffe69e6cef0b3e6ea75647bb2d360d463"
+}

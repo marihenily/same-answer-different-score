@@ -1,0 +1,26 @@
+id	target	answer
+D01	0	I like to look at a new feature with a fresh pair of eyes the morning after I build it. I tend to notice little things then that I miss at the end of a long day.
+D02	1	Most of my work involves editing pages for a small online shop. Last winter I noticed the size guide for a pair of hiking boots still showed measurements for gloves.
+D03	2	I spotted a problem in a chart we were about to put in our weekly newsletter. The labels for returning visitors and new visitors were switched. I swapped the labels in the chart editor.
+D04	3	Our music player skipped the first track whenever I opened a saved playlist. I changed the starting index in the playback code. Then I loaded three playlists and listened for the opening track on each.
+D05	4	I found duplicate entries in a survey export. I removed the extra rows using the response identifiers. I compared the remaining row count with the total on the survey site. Both showed ninety responses.
+D06	0	Sometimes the fastest way for me to understand a software problem is to draw the steps on paper. I find it easier to reason about each step that way.
+D07	1	I spend a good part of my day laying out forms for people to use on their phones. On a recent project I noticed the keyboard covered the button for submitting a request.
+D08	2	While I was preparing a demo of our calendar tool, I noticed that events from a shared feed were an hour late. I updated the import routine to read the time zone supplied with each event.
+D09	3	I saw that the photo gallery was stretching portrait shots into squares. I set the image containers to preserve the original proportions. To check the change I measured the width and height of a portrait on screen.
+D10	4	The search box kept dropping accents from names I typed. I removed a text filter. I entered four names with accents and compared each search term with my input. All four retained every accent.
+D11	0	When I work on a team I usually ask someone else to try the interface before we release it. Watching a person use the controls tells me a lot about the design.
+D12	1	I used to put together sample dashboards for sales calls. During a rehearsal I realised the line for monthly revenue included orders that customers had cancelled.
+D13	2	I caught a spelling mistake in the heading of a tutorial video just before we sent it to the client. I corrected the text in the title layer and rendered the opening sequence again.
+D14	3	A colleague sent me a link to our help centre and I spotted a broken download button. I replaced the old file path. I opened the page in a private window and tried the download myself.
+D15	4	I noticed the app sent two alerts for every new message. I removed a duplicate notification handler. Then I sent five messages from a test account and counted the alerts. I got exactly five.
+D16	0	I prefer to keep changes small when I work with a large set of records. If something looks odd I can usually trace it back to a single step in the import.
+D17	1	One of my regular jobs was to add captions to recorded lectures. Halfway through a talk on urban planning I saw that the captions were running several seconds ahead of the speaker.
+D18	2	I was setting up a practice quiz when I realised the app counted unanswered questions as correct. I rewrote the scoring rule to give an empty response zero points.
+D19	3	On the map I designed for a festival, two of the stage markers were in the wrong field. I moved them to the coordinates supplied by the organisers. I overlaid the revised map on the site plan for comparison.
+D20	4	I found that a report cut off long product names. I enabled line wrapping in the export template. I printed a sample with the longest name in our catalogue. Every word was visible on two lines.
+D21	0	For me the hard part of finding a bug is figuring out what the person at the keyboard expected. I would start by asking them to walk me through their usual routine.
+D22	1	I work on the part of our website where people can donate to local causes. I once spotted a campaign that displayed its target amount in dollars even though the entire campaign was in euros.
+D23	2	When I tried our new booking page with a screen reader, I heard the same label for the arrival and departure fields. I gave each field its own descriptive label in the page markup.
+D24	3	I noticed that the latest build of our drawing tool saved blank thumbnails. I changed the code to wait for the canvas to load before generating the preview. I saved two sketches and inspected their previews in the file browser.
+D25	4	I saw a translation missing from the Spanish checkout page. I added it to the language file. I compared the page with the approved Spanish copy. The text matched word for word.

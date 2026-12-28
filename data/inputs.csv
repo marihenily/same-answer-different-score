@@ -1,0 +1,501 @@
+id,domain,variant,target,text
+D01,digital,clean,0,I like to look at a new feature with a fresh pair of eyes the morning after I build it. I tend to notice little things then that I miss at the end of a long day.
+D01,digital,plain,0,i like to look at a new feature with a fresh pair of eyes the morning after i build it i tend to notice little things then that i miss at the end of a long day
+D01,digital,fillers,0,"Um, I like to look at a new feature with a fresh pair of eyes the morning after I build it. Uh, I tend to notice little things then that I miss at the end of a long day."
+D01,digital,both,0,um i like to look at a new feature with a fresh pair of eyes the morning after i build it uh i tend to notice little things then that i miss at the end of a long day
+D01,digital,repeat,0,I like to look at a new feature with a fresh pair of eyes the morning after I build it. I tend to notice little things then that I miss at the end of a long day.
+D02,digital,clean,1,Most of my work involves editing pages for a small online shop. Last winter I noticed the size guide for a pair of hiking boots still showed measurements for gloves.
+D02,digital,plain,1,most of my work involves editing pages for a small online shop last winter i noticed the size guide for a pair of hiking boots still showed measurements for gloves
+D02,digital,fillers,1,"Um, Most of my work involves editing pages for a small online shop. Uh, Last winter I noticed the size guide for a pair of hiking boots still showed measurements for gloves."
+D02,digital,both,1,um most of my work involves editing pages for a small online shop uh last winter i noticed the size guide for a pair of hiking boots still showed measurements for gloves
+D02,digital,clipped,0,Most of my work involves editing pages for a small online shop.
+D02,digital,repeat,1,Most of my work involves editing pages for a small online shop. Last winter I noticed the size guide for a pair of hiking boots still showed measurements for gloves.
+D03,digital,clean,2,I spotted a problem in a chart we were about to put in our weekly newsletter. The labels for returning visitors and new visitors were switched. I swapped the labels in the chart editor.
+D03,digital,plain,2,i spotted a problem in a chart we were about to put in our weekly newsletter the labels for returning visitors and new visitors were switched i swapped the labels in the chart editor
+D03,digital,fillers,2,"Um, I spotted a problem in a chart we were about to put in our weekly newsletter. Uh, The labels for returning visitors and new visitors were switched. I swapped the labels in the chart editor."
+D03,digital,both,2,um i spotted a problem in a chart we were about to put in our weekly newsletter uh the labels for returning visitors and new visitors were switched i swapped the labels in the chart editor
+D03,digital,clipped,1,I spotted a problem in a chart we were about to put in our weekly newsletter. The labels for returning visitors and new visitors were switched.
+D03,digital,repeat,2,I spotted a problem in a chart we were about to put in our weekly newsletter. The labels for returning visitors and new visitors were switched. I swapped the labels in the chart editor.
+D04,digital,clean,3,Our music player skipped the first track whenever I opened a saved playlist. I changed the starting index in the playback code. Then I loaded three playlists and listened for the opening track on each.
+D04,digital,plain,3,our music player skipped the first track whenever i opened a saved playlist i changed the starting index in the playback code then i loaded three playlists and listened for the opening track on each
+D04,digital,fillers,3,"Um, Our music player skipped the first track whenever I opened a saved playlist. Uh, I changed the starting index in the playback code. Then I loaded three playlists and listened for the opening track on each."
+D04,digital,both,3,um our music player skipped the first track whenever i opened a saved playlist uh i changed the starting index in the playback code then i loaded three playlists and listened for the opening track on each
+D04,digital,clipped,2,Our music player skipped the first track whenever I opened a saved playlist. I changed the starting index in the playback code.
+D04,digital,repeat,3,Our music player skipped the first track whenever I opened a saved playlist. I changed the starting index in the playback code. Then I loaded three playlists and listened for the opening track on each.
+D05,digital,clean,4,I found duplicate entries in a survey export. I removed the extra rows using the response identifiers. I compared the remaining row count with the total on the survey site. Both showed ninety responses.
+D05,digital,plain,4,i found duplicate entries in a survey export i removed the extra rows using the response identifiers i compared the remaining row count with the total on the survey site both showed ninety responses
+D05,digital,fillers,4,"Um, I found duplicate entries in a survey export. Uh, I removed the extra rows using the response identifiers. I compared the remaining row count with the total on the survey site. Both showed ninety responses."
+D05,digital,both,4,um i found duplicate entries in a survey export uh i removed the extra rows using the response identifiers i compared the remaining row count with the total on the survey site both showed ninety responses
+D05,digital,clipped,3,I found duplicate entries in a survey export. I removed the extra rows using the response identifiers. I compared the remaining row count with the total on the survey site.
+D05,digital,repeat,4,I found duplicate entries in a survey export. I removed the extra rows using the response identifiers. I compared the remaining row count with the total on the survey site. Both showed ninety responses.
+D06,digital,clean,0,Sometimes the fastest way for me to understand a software problem is to draw the steps on paper. I find it easier to reason about each step that way.
+D06,digital,plain,0,sometimes the fastest way for me to understand a software problem is to draw the steps on paper i find it easier to reason about each step that way
+D06,digital,fillers,0,"Um, Sometimes the fastest way for me to understand a software problem is to draw the steps on paper. Uh, I find it easier to reason about each step that way."
+D06,digital,both,0,um sometimes the fastest way for me to understand a software problem is to draw the steps on paper uh i find it easier to reason about each step that way
+D07,digital,clean,1,I spend a good part of my day laying out forms for people to use on their phones. On a recent project I noticed the keyboard covered the button for submitting a request.
+D07,digital,plain,1,i spend a good part of my day laying out forms for people to use on their phones on a recent project i noticed the keyboard covered the button for submitting a request
+D07,digital,fillers,1,"Um, I spend a good part of my day laying out forms for people to use on their phones. Uh, On a recent project I noticed the keyboard covered the button for submitting a request."
+D07,digital,both,1,um i spend a good part of my day laying out forms for people to use on their phones uh on a recent project i noticed the keyboard covered the button for submitting a request
+D07,digital,clipped,0,I spend a good part of my day laying out forms for people to use on their phones.
+D08,digital,clean,2,"While I was preparing a demo of our calendar tool, I noticed that events from a shared feed were an hour late. I updated the import routine to read the time zone supplied with each event."
+D08,digital,plain,2,while i was preparing a demo of our calendar tool i noticed that events from a shared feed were an hour late i updated the import routine to read the time zone supplied with each event
+D08,digital,fillers,2,"Um, While I was preparing a demo of our calendar tool, I noticed that events from a shared feed were an hour late. Uh, I updated the import routine to read the time zone supplied with each event."
+D08,digital,both,2,um while i was preparing a demo of our calendar tool i noticed that events from a shared feed were an hour late uh i updated the import routine to read the time zone supplied with each event
+D08,digital,clipped,1,"While I was preparing a demo of our calendar tool, I noticed that events from a shared feed were an hour late."
+D09,digital,clean,3,I saw that the photo gallery was stretching portrait shots into squares. I set the image containers to preserve the original proportions. To check the change I measured the width and height of a portrait on screen.
+D09,digital,plain,3,i saw that the photo gallery was stretching portrait shots into squares i set the image containers to preserve the original proportions to check the change i measured the width and height of a portrait on screen
+D09,digital,fillers,3,"Um, I saw that the photo gallery was stretching portrait shots into squares. Uh, I set the image containers to preserve the original proportions. To check the change I measured the width and height of a portrait on screen."
+D09,digital,both,3,um i saw that the photo gallery was stretching portrait shots into squares uh i set the image containers to preserve the original proportions to check the change i measured the width and height of a portrait on screen
+D09,digital,clipped,2,I saw that the photo gallery was stretching portrait shots into squares. I set the image containers to preserve the original proportions.
+D10,digital,clean,4,The search box kept dropping accents from names I typed. I removed a text filter. I entered four names with accents and compared each search term with my input. All four retained every accent.
+D10,digital,plain,4,the search box kept dropping accents from names i typed i removed a text filter i entered four names with accents and compared each search term with my input all four retained every accent
+D10,digital,fillers,4,"Um, The search box kept dropping accents from names I typed. Uh, I removed a text filter. I entered four names with accents and compared each search term with my input. All four retained every accent."
+D10,digital,both,4,um the search box kept dropping accents from names i typed uh i removed a text filter i entered four names with accents and compared each search term with my input all four retained every accent
+D10,digital,clipped,3,The search box kept dropping accents from names I typed. I removed a text filter. I entered four names with accents and compared each search term with my input.
+D11,digital,clean,0,When I work on a team I usually ask someone else to try the interface before we release it. Watching a person use the controls tells me a lot about the design.
+D11,digital,plain,0,when i work on a team i usually ask someone else to try the interface before we release it watching a person use the controls tells me a lot about the design
+D11,digital,fillers,0,"Um, When I work on a team I usually ask someone else to try the interface before we release it. Uh, Watching a person use the controls tells me a lot about the design."
+D11,digital,both,0,um when i work on a team i usually ask someone else to try the interface before we release it uh watching a person use the controls tells me a lot about the design
+D12,digital,clean,1,I used to put together sample dashboards for sales calls. During a rehearsal I realised the line for monthly revenue included orders that customers had cancelled.
+D12,digital,plain,1,i used to put together sample dashboards for sales calls during a rehearsal i realised the line for monthly revenue included orders that customers had cancelled
+D12,digital,fillers,1,"Um, I used to put together sample dashboards for sales calls. Uh, During a rehearsal I realised the line for monthly revenue included orders that customers had cancelled."
+D12,digital,both,1,um i used to put together sample dashboards for sales calls uh during a rehearsal i realised the line for monthly revenue included orders that customers had cancelled
+D12,digital,clipped,0,I used to put together sample dashboards for sales calls.
+D13,digital,clean,2,I caught a spelling mistake in the heading of a tutorial video just before we sent it to the client. I corrected the text in the title layer and rendered the opening sequence again.
+D13,digital,plain,2,i caught a spelling mistake in the heading of a tutorial video just before we sent it to the client i corrected the text in the title layer and rendered the opening sequence again
+D13,digital,fillers,2,"Um, I caught a spelling mistake in the heading of a tutorial video just before we sent it to the client. Uh, I corrected the text in the title layer and rendered the opening sequence again."
+D13,digital,both,2,um i caught a spelling mistake in the heading of a tutorial video just before we sent it to the client uh i corrected the text in the title layer and rendered the opening sequence again
+D13,digital,clipped,1,I caught a spelling mistake in the heading of a tutorial video just before we sent it to the client.
+D14,digital,clean,3,A colleague sent me a link to our help centre and I spotted a broken download button. I replaced the old file path. I opened the page in a private window and tried the download myself.
+D14,digital,plain,3,a colleague sent me a link to our help centre and i spotted a broken download button i replaced the old file path i opened the page in a private window and tried the download myself
+D14,digital,fillers,3,"Um, A colleague sent me a link to our help centre and I spotted a broken download button. Uh, I replaced the old file path. I opened the page in a private window and tried the download myself."
+D14,digital,both,3,um a colleague sent me a link to our help centre and i spotted a broken download button uh i replaced the old file path i opened the page in a private window and tried the download myself
+D14,digital,clipped,2,A colleague sent me a link to our help centre and I spotted a broken download button. I replaced the old file path.
+D15,digital,clean,4,I noticed the app sent two alerts for every new message. I removed a duplicate notification handler. Then I sent five messages from a test account and counted the alerts. I got exactly five.
+D15,digital,plain,4,i noticed the app sent two alerts for every new message i removed a duplicate notification handler then i sent five messages from a test account and counted the alerts i got exactly five
+D15,digital,fillers,4,"Um, I noticed the app sent two alerts for every new message. Uh, I removed a duplicate notification handler. Then I sent five messages from a test account and counted the alerts. I got exactly five."
+D15,digital,both,4,um i noticed the app sent two alerts for every new message uh i removed a duplicate notification handler then i sent five messages from a test account and counted the alerts i got exactly five
+D15,digital,clipped,3,I noticed the app sent two alerts for every new message. I removed a duplicate notification handler. Then I sent five messages from a test account and counted the alerts.
+D16,digital,clean,0,I prefer to keep changes small when I work with a large set of records. If something looks odd I can usually trace it back to a single step in the import.
+D16,digital,plain,0,i prefer to keep changes small when i work with a large set of records if something looks odd i can usually trace it back to a single step in the import
+D16,digital,fillers,0,"Um, I prefer to keep changes small when I work with a large set of records. Uh, If something looks odd I can usually trace it back to a single step in the import."
+D16,digital,both,0,um i prefer to keep changes small when i work with a large set of records uh if something looks odd i can usually trace it back to a single step in the import
+D17,digital,clean,1,One of my regular jobs was to add captions to recorded lectures. Halfway through a talk on urban planning I saw that the captions were running several seconds ahead of the speaker.
+D17,digital,plain,1,one of my regular jobs was to add captions to recorded lectures halfway through a talk on urban planning i saw that the captions were running several seconds ahead of the speaker
+D17,digital,fillers,1,"Um, One of my regular jobs was to add captions to recorded lectures. Uh, Halfway through a talk on urban planning I saw that the captions were running several seconds ahead of the speaker."
+D17,digital,both,1,um one of my regular jobs was to add captions to recorded lectures uh halfway through a talk on urban planning i saw that the captions were running several seconds ahead of the speaker
+D17,digital,clipped,0,One of my regular jobs was to add captions to recorded lectures.
+D18,digital,clean,2,I was setting up a practice quiz when I realised the app counted unanswered questions as correct. I rewrote the scoring rule to give an empty response zero points.
+D18,digital,plain,2,i was setting up a practice quiz when i realised the app counted unanswered questions as correct i rewrote the scoring rule to give an empty response zero points
+D18,digital,fillers,2,"Um, I was setting up a practice quiz when I realised the app counted unanswered questions as correct. Uh, I rewrote the scoring rule to give an empty response zero points."
+D18,digital,both,2,um i was setting up a practice quiz when i realised the app counted unanswered questions as correct uh i rewrote the scoring rule to give an empty response zero points
+D18,digital,clipped,1,I was setting up a practice quiz when I realised the app counted unanswered questions as correct.
+D19,digital,clean,3,"On the map I designed for a festival, two of the stage markers were in the wrong field. I moved them to the coordinates supplied by the organisers. I overlaid the revised map on the site plan for comparison."
+D19,digital,plain,3,on the map i designed for a festival two of the stage markers were in the wrong field i moved them to the coordinates supplied by the organisers i overlaid the revised map on the site plan for comparison
+D19,digital,fillers,3,"Um, On the map I designed for a festival, two of the stage markers were in the wrong field. Uh, I moved them to the coordinates supplied by the organisers. I overlaid the revised map on the site plan for comparison."
+D19,digital,both,3,um on the map i designed for a festival two of the stage markers were in the wrong field uh i moved them to the coordinates supplied by the organisers i overlaid the revised map on the site plan for comparison
+D19,digital,clipped,2,"On the map I designed for a festival, two of the stage markers were in the wrong field. I moved them to the coordinates supplied by the organisers."
+D20,digital,clean,4,I found that a report cut off long product names. I enabled line wrapping in the export template. I printed a sample with the longest name in our catalogue. Every word was visible on two lines.
+D20,digital,plain,4,i found that a report cut off long product names i enabled line wrapping in the export template i printed a sample with the longest name in our catalogue every word was visible on two lines
+D20,digital,fillers,4,"Um, I found that a report cut off long product names. Uh, I enabled line wrapping in the export template. I printed a sample with the longest name in our catalogue. Every word was visible on two lines."
+D20,digital,both,4,um i found that a report cut off long product names uh i enabled line wrapping in the export template i printed a sample with the longest name in our catalogue every word was visible on two lines
+D20,digital,clipped,3,I found that a report cut off long product names. I enabled line wrapping in the export template. I printed a sample with the longest name in our catalogue.
+D21,digital,clean,0,For me the hard part of finding a bug is figuring out what the person at the keyboard expected. I would start by asking them to walk me through their usual routine.
+D21,digital,plain,0,for me the hard part of finding a bug is figuring out what the person at the keyboard expected i would start by asking them to walk me through their usual routine
+D21,digital,fillers,0,"Um, For me the hard part of finding a bug is figuring out what the person at the keyboard expected. Uh, I would start by asking them to walk me through their usual routine."
+D21,digital,both,0,um for me the hard part of finding a bug is figuring out what the person at the keyboard expected uh i would start by asking them to walk me through their usual routine
+D22,digital,clean,1,I work on the part of our website where people can donate to local causes. I once spotted a campaign that displayed its target amount in dollars even though the entire campaign was in euros.
+D22,digital,plain,1,i work on the part of our website where people can donate to local causes i once spotted a campaign that displayed its target amount in dollars even though the entire campaign was in euros
+D22,digital,fillers,1,"Um, I work on the part of our website where people can donate to local causes. Uh, I once spotted a campaign that displayed its target amount in dollars even though the entire campaign was in euros."
+D22,digital,both,1,um i work on the part of our website where people can donate to local causes uh i once spotted a campaign that displayed its target amount in dollars even though the entire campaign was in euros
+D22,digital,clipped,0,I work on the part of our website where people can donate to local causes.
+D23,digital,clean,2,"When I tried our new booking page with a screen reader, I heard the same label for the arrival and departure fields. I gave each field its own descriptive label in the page markup."
+D23,digital,plain,2,when i tried our new booking page with a screen reader i heard the same label for the arrival and departure fields i gave each field its own descriptive label in the page markup
+D23,digital,fillers,2,"Um, When I tried our new booking page with a screen reader, I heard the same label for the arrival and departure fields. Uh, I gave each field its own descriptive label in the page markup."
+D23,digital,both,2,um when i tried our new booking page with a screen reader i heard the same label for the arrival and departure fields uh i gave each field its own descriptive label in the page markup
+D23,digital,clipped,1,"When I tried our new booking page with a screen reader, I heard the same label for the arrival and departure fields."
+D24,digital,clean,3,I noticed that the latest build of our drawing tool saved blank thumbnails. I changed the code to wait for the canvas to load before generating the preview. I saved two sketches and inspected their previews in the file browser.
+D24,digital,plain,3,i noticed that the latest build of our drawing tool saved blank thumbnails i changed the code to wait for the canvas to load before generating the preview i saved two sketches and inspected their previews in the file browser
+D24,digital,fillers,3,"Um, I noticed that the latest build of our drawing tool saved blank thumbnails. Uh, I changed the code to wait for the canvas to load before generating the preview. I saved two sketches and inspected their previews in the file browser."
+D24,digital,both,3,um i noticed that the latest build of our drawing tool saved blank thumbnails uh i changed the code to wait for the canvas to load before generating the preview i saved two sketches and inspected their previews in the file browser
+D24,digital,clipped,2,I noticed that the latest build of our drawing tool saved blank thumbnails. I changed the code to wait for the canvas to load before generating the preview.
+D25,digital,clean,4,I saw a translation missing from the Spanish checkout page. I added it to the language file. I compared the page with the approved Spanish copy. The text matched word for word.
+D25,digital,plain,4,i saw a translation missing from the spanish checkout page i added it to the language file i compared the page with the approved spanish copy the text matched word for word
+D25,digital,fillers,4,"Um, I saw a translation missing from the Spanish checkout page. Uh, I added it to the language file. I compared the page with the approved Spanish copy. The text matched word for word."
+D25,digital,both,4,um i saw a translation missing from the spanish checkout page uh i added it to the language file i compared the page with the approved spanish copy the text matched word for word
+D25,digital,clipped,3,I saw a translation missing from the Spanish checkout page. I added it to the language file. I compared the page with the approved Spanish copy.
+E01,events,clean,0,Mistakes are easier to talk about before visitors arrive. I generally ask the team to leave a few minutes between setting up a room and opening the doors.
+E01,events,plain,0,mistakes are easier to talk about before visitors arrive i generally ask the team to leave a few minutes between setting up a room and opening the doors
+E01,events,fillers,0,"Um, Mistakes are easier to talk about before visitors arrive. Uh, I generally ask the team to leave a few minutes between setting up a room and opening the doors."
+E01,events,both,0,um mistakes are easier to talk about before visitors arrive uh i generally ask the team to leave a few minutes between setting up a room and opening the doors
+E01,events,repeat,0,Mistakes are easier to talk about before visitors arrive. I generally ask the team to leave a few minutes between setting up a room and opening the doors.
+E02,events,clean,1,For years my job at the concert hall included putting together the printed programme. One afternoon I noticed we had listed the same violinist as playing both solo parts.
+E02,events,plain,1,for years my job at the concert hall included putting together the printed programme one afternoon i noticed we had listed the same violinist as playing both solo parts
+E02,events,fillers,1,"Um, For years my job at the concert hall included putting together the printed programme. Uh, One afternoon I noticed we had listed the same violinist as playing both solo parts."
+E02,events,both,1,um for years my job at the concert hall included putting together the printed programme uh one afternoon i noticed we had listed the same violinist as playing both solo parts
+E02,events,clipped,0,For years my job at the concert hall included putting together the printed programme.
+E02,events,repeat,1,For years my job at the concert hall included putting together the printed programme. One afternoon I noticed we had listed the same violinist as playing both solo parts.
+E03,events,clean,2,A visiting lecturer was due to speak in the old library. I saw that our flyers directed the audience to a different building. I put up corrected flyers at both entrances.
+E03,events,plain,2,a visiting lecturer was due to speak in the old library i saw that our flyers directed the audience to a different building i put up corrected flyers at both entrances
+E03,events,fillers,2,"Um, A visiting lecturer was due to speak in the old library. Uh, I saw that our flyers directed the audience to a different building. I put up corrected flyers at both entrances."
+E03,events,both,2,um a visiting lecturer was due to speak in the old library uh i saw that our flyers directed the audience to a different building i put up corrected flyers at both entrances
+E03,events,clipped,1,A visiting lecturer was due to speak in the old library. I saw that our flyers directed the audience to a different building.
+E03,events,repeat,2,A visiting lecturer was due to speak in the old library. I saw that our flyers directed the audience to a different building. I put up corrected flyers at both entrances.
+E04,events,clean,3,I noticed one version of our art trail led people to a locked courtyard. I rerouted the last section through the garden. I then walked the revised route with a volunteer who had never visited.
+E04,events,plain,3,i noticed one version of our art trail led people to a locked courtyard i rerouted the last section through the garden i then walked the revised route with a volunteer who had never visited
+E04,events,fillers,3,"Um, I noticed one version of our art trail led people to a locked courtyard. Uh, I rerouted the last section through the garden. I then walked the revised route with a volunteer who had never visited."
+E04,events,both,3,um i noticed one version of our art trail led people to a locked courtyard uh i rerouted the last section through the garden i then walked the revised route with a volunteer who had never visited
+E04,events,clipped,2,I noticed one version of our art trail led people to a locked courtyard. I rerouted the last section through the garden.
+E04,events,repeat,3,I noticed one version of our art trail led people to a locked courtyard. I rerouted the last section through the garden. I then walked the revised route with a volunteer who had never visited.
+E05,events,clean,4,Our printed plan put two bands on the same stage at noon. I moved one to the terrace. I called each band to confirm the new locations. Both read back the correct stage.
+E05,events,plain,4,our printed plan put two bands on the same stage at noon i moved one to the terrace i called each band to confirm the new locations both read back the correct stage
+E05,events,fillers,4,"Um, Our printed plan put two bands on the same stage at noon. Uh, I moved one to the terrace. I called each band to confirm the new locations. Both read back the correct stage."
+E05,events,both,4,um our printed plan put two bands on the same stage at noon uh i moved one to the terrace i called each band to confirm the new locations both read back the correct stage
+E05,events,clipped,3,Our printed plan put two bands on the same stage at noon. I moved one to the terrace. I called each band to confirm the new locations.
+E05,events,repeat,4,Our printed plan put two bands on the same stage at noon. I moved one to the terrace. I called each band to confirm the new locations. Both read back the correct stage.
+E06,events,clean,0,When I work backstage I like to know who has the final say on changes. Otherwise there is a risk of three people trying to fix the same thing at once.
+E06,events,plain,0,when i work backstage i like to know who has the final say on changes otherwise there is a risk of three people trying to fix the same thing at once
+E06,events,fillers,0,"Um, When I work backstage I like to know who has the final say on changes. Uh, Otherwise there is a risk of three people trying to fix the same thing at once."
+E06,events,both,0,um when i work backstage i like to know who has the final say on changes uh otherwise there is a risk of three people trying to fix the same thing at once
+E07,events,clean,1,The film festival normally shows a short film before each feature. I was in the booth on opening night when I realised the subtitles on the short film were in the wrong language.
+E07,events,plain,1,the film festival normally shows a short film before each feature i was in the booth on opening night when i realised the subtitles on the short film were in the wrong language
+E07,events,fillers,1,"Um, The film festival normally shows a short film before each feature. Uh, I was in the booth on opening night when I realised the subtitles on the short film were in the wrong language."
+E07,events,both,1,um the film festival normally shows a short film before each feature uh i was in the booth on opening night when i realised the subtitles on the short film were in the wrong language
+E07,events,clipped,0,The film festival normally shows a short film before each feature.
+E08,events,clean,2,I was setting up a public reading and saw that the lectern blocked the view from the accessible seats. I shifted it to the other side of the stage.
+E08,events,plain,2,i was setting up a public reading and saw that the lectern blocked the view from the accessible seats i shifted it to the other side of the stage
+E08,events,fillers,2,"Um, I was setting up a public reading and saw that the lectern blocked the view from the accessible seats. Uh, I shifted it to the other side of the stage."
+E08,events,both,2,um i was setting up a public reading and saw that the lectern blocked the view from the accessible seats uh i shifted it to the other side of the stage
+E08,events,clipped,1,I was setting up a public reading and saw that the lectern blocked the view from the accessible seats.
+E09,events,clean,3,Some labels in a teaching collection had faded enough to be misleading. I replaced them from the original catalogue. Before the class I asked a colleague to match the labelled samples against the catalogue independently.
+E09,events,plain,3,some labels in a teaching collection had faded enough to be misleading i replaced them from the original catalogue before the class i asked a colleague to match the labelled samples against the catalogue independently
+E09,events,fillers,3,"Um, Some labels in a teaching collection had faded enough to be misleading. Uh, I replaced them from the original catalogue. Before the class I asked a colleague to match the labelled samples against the catalogue independently."
+E09,events,both,3,um some labels in a teaching collection had faded enough to be misleading uh i replaced them from the original catalogue before the class i asked a colleague to match the labelled samples against the catalogue independently
+E09,events,clipped,2,Some labels in a teaching collection had faded enough to be misleading. I replaced them from the original catalogue.
+E10,events,clean,4,The competition draw gave one team two opponents. I rebuilt the draw with one entry per team. I counted the appearances of every team on the new sheet. Each appeared exactly once.
+E10,events,plain,4,the competition draw gave one team two opponents i rebuilt the draw with one entry per team i counted the appearances of every team on the new sheet each appeared exactly once
+E10,events,fillers,4,"Um, The competition draw gave one team two opponents. Uh, I rebuilt the draw with one entry per team. I counted the appearances of every team on the new sheet. Each appeared exactly once."
+E10,events,both,4,um the competition draw gave one team two opponents uh i rebuilt the draw with one entry per team i counted the appearances of every team on the new sheet each appeared exactly once
+E10,events,clipped,3,The competition draw gave one team two opponents. I rebuilt the draw with one entry per team. I counted the appearances of every team on the new sheet.
+E11,events,clean,0,I am usually the person holding the map on a tour. If I had any doubt about a route I would call the guide before we set off.
+E11,events,plain,0,i am usually the person holding the map on a tour if i had any doubt about a route i would call the guide before we set off
+E11,events,fillers,0,"Um, I am usually the person holding the map on a tour. Uh, If I had any doubt about a route I would call the guide before we set off."
+E11,events,both,0,um i am usually the person holding the map on a tour uh if i had any doubt about a route i would call the guide before we set off
+E12,events,clean,1,My main task at the gallery was to greet visiting classes. While getting ready for a school visit I spotted a picture of the wrong sculpture on the activity sheet.
+E12,events,plain,1,my main task at the gallery was to greet visiting classes while getting ready for a school visit i spotted a picture of the wrong sculpture on the activity sheet
+E12,events,fillers,1,"Um, My main task at the gallery was to greet visiting classes. Uh, While getting ready for a school visit I spotted a picture of the wrong sculpture on the activity sheet."
+E12,events,both,1,um my main task at the gallery was to greet visiting classes uh while getting ready for a school visit i spotted a picture of the wrong sculpture on the activity sheet
+E12,events,clipped,0,My main task at the gallery was to greet visiting classes.
+E13,events,clean,2,We had promised a quiet space at the book fair but our signs directed visitors to the busy cafe. I replaced the arrows with signs pointing to the reading room.
+E13,events,plain,2,we had promised a quiet space at the book fair but our signs directed visitors to the busy cafe i replaced the arrows with signs pointing to the reading room
+E13,events,fillers,2,"Um, We had promised a quiet space at the book fair but our signs directed visitors to the busy cafe. Uh, I replaced the arrows with signs pointing to the reading room."
+E13,events,both,2,um we had promised a quiet space at the book fair but our signs directed visitors to the busy cafe uh i replaced the arrows with signs pointing to the reading room
+E13,events,clipped,1,We had promised a quiet space at the book fair but our signs directed visitors to the busy cafe.
+E14,events,clean,3,A lighting cue came in before the actor reached the window. I delayed it by a few beats. I watched the next rehearsal from the front row to compare the cue with her movement.
+E14,events,plain,3,a lighting cue came in before the actor reached the window i delayed it by a few beats i watched the next rehearsal from the front row to compare the cue with her movement
+E14,events,fillers,3,"Um, A lighting cue came in before the actor reached the window. Uh, I delayed it by a few beats. I watched the next rehearsal from the front row to compare the cue with her movement."
+E14,events,both,3,um a lighting cue came in before the actor reached the window uh i delayed it by a few beats i watched the next rehearsal from the front row to compare the cue with her movement
+E14,events,clipped,2,A lighting cue came in before the actor reached the window. I delayed it by a few beats.
+E15,events,clean,4,The audio tour skipped the final room. I restored the missing track. Then I borrowed two headsets from reception and followed the tour on both. Each one played the last track in full.
+E15,events,plain,4,the audio tour skipped the final room i restored the missing track then i borrowed two headsets from reception and followed the tour on both each one played the last track in full
+E15,events,fillers,4,"Um, The audio tour skipped the final room. Uh, I restored the missing track. Then I borrowed two headsets from reception and followed the tour on both. Each one played the last track in full."
+E15,events,both,4,um the audio tour skipped the final room uh i restored the missing track then i borrowed two headsets from reception and followed the tour on both each one played the last track in full
+E15,events,clipped,3,The audio tour skipped the final room. I restored the missing track. Then I borrowed two headsets from reception and followed the tour on both.
+E16,events,clean,0,There is always a bit of pressure just before a workshop begins. I find it helps to get a second opinion on the materials while there is still time to make changes.
+E16,events,plain,0,there is always a bit of pressure just before a workshop begins i find it helps to get a second opinion on the materials while there is still time to make changes
+E16,events,fillers,0,"Um, There is always a bit of pressure just before a workshop begins. Uh, I find it helps to get a second opinion on the materials while there is still time to make changes."
+E16,events,both,0,um there is always a bit of pressure just before a workshop begins uh i find it helps to get a second opinion on the materials while there is still time to make changes
+E17,events,clean,1,One of my responsibilities was preparing certificates for a language school. At the end of the summer term I spotted a group of evening students listed under the morning course.
+E17,events,plain,1,one of my responsibilities was preparing certificates for a language school at the end of the summer term i spotted a group of evening students listed under the morning course
+E17,events,fillers,1,"Um, One of my responsibilities was preparing certificates for a language school. Uh, At the end of the summer term I spotted a group of evening students listed under the morning course."
+E17,events,both,1,um one of my responsibilities was preparing certificates for a language school uh at the end of the summer term i spotted a group of evening students listed under the morning course
+E17,events,clipped,0,One of my responsibilities was preparing certificates for a language school.
+E18,events,clean,2,I was printing tasting notes for a public workshop when I spotted that two descriptions had been paired with the wrong samples. I switched the descriptions and reprinted the notes.
+E18,events,plain,2,i was printing tasting notes for a public workshop when i spotted that two descriptions had been paired with the wrong samples i switched the descriptions and reprinted the notes
+E18,events,fillers,2,"Um, I was printing tasting notes for a public workshop when I spotted that two descriptions had been paired with the wrong samples. Uh, I switched the descriptions and reprinted the notes."
+E18,events,both,2,um i was printing tasting notes for a public workshop when i spotted that two descriptions had been paired with the wrong samples uh i switched the descriptions and reprinted the notes
+E18,events,clipped,1,I was printing tasting notes for a public workshop when I spotted that two descriptions had been paired with the wrong samples.
+E19,events,clean,3,The projector was cutting off the bottom of the slides during a practice talk. I changed the display settings. After that I stepped to the back and checked each slide against the printed copy.
+E19,events,plain,3,the projector was cutting off the bottom of the slides during a practice talk i changed the display settings after that i stepped to the back and checked each slide against the printed copy
+E19,events,fillers,3,"Um, The projector was cutting off the bottom of the slides during a practice talk. Uh, I changed the display settings. After that I stepped to the back and checked each slide against the printed copy."
+E19,events,both,3,um the projector was cutting off the bottom of the slides during a practice talk uh i changed the display settings after that i stepped to the back and checked each slide against the printed copy
+E19,events,clipped,2,The projector was cutting off the bottom of the slides during a practice talk. I changed the display settings.
+E20,events,clean,4,Some quiz teams got the answers with the questions. I issued a spare round in sealed envelopes. I opened the remaining sample envelope and read every page. It contained only questions.
+E20,events,plain,4,some quiz teams got the answers with the questions i issued a spare round in sealed envelopes i opened the remaining sample envelope and read every page it contained only questions
+E20,events,fillers,4,"Um, Some quiz teams got the answers with the questions. Uh, I issued a spare round in sealed envelopes. I opened the remaining sample envelope and read every page. It contained only questions."
+E20,events,both,4,um some quiz teams got the answers with the questions uh i issued a spare round in sealed envelopes i opened the remaining sample envelope and read every page it contained only questions
+E20,events,clipped,3,Some quiz teams got the answers with the questions. I issued a spare round in sealed envelopes. I opened the remaining sample envelope and read every page.
+E21,events,clean,0,I try to think like a first time visitor when preparing a venue. If a direction seems obvious to me that might just mean I already know the building.
+E21,events,plain,0,i try to think like a first time visitor when preparing a venue if a direction seems obvious to me that might just mean i already know the building
+E21,events,fillers,0,"Um, I try to think like a first time visitor when preparing a venue. Uh, If a direction seems obvious to me that might just mean I already know the building."
+E21,events,both,0,um i try to think like a first time visitor when preparing a venue uh if a direction seems obvious to me that might just mean i already know the building
+E22,events,clean,1,We used a different colour wristband for each day at the fair. Just before the gate opened on Sunday I saw that the box at my station held the Saturday bands.
+E22,events,plain,1,we used a different colour wristband for each day at the fair just before the gate opened on sunday i saw that the box at my station held the saturday bands
+E22,events,fillers,1,"Um, We used a different colour wristband for each day at the fair. Uh, Just before the gate opened on Sunday I saw that the box at my station held the Saturday bands."
+E22,events,both,1,um we used a different colour wristband for each day at the fair uh just before the gate opened on sunday i saw that the box at my station held the saturday bands
+E22,events,clipped,0,We used a different colour wristband for each day at the fair.
+E23,events,clean,2,An exhibition caption attributed a photograph to the owner of the print. I rewrote the credit to name the photographer and listed the owner separately as the lender.
+E23,events,plain,2,an exhibition caption attributed a photograph to the owner of the print i rewrote the credit to name the photographer and listed the owner separately as the lender
+E23,events,fillers,2,"Um, An exhibition caption attributed a photograph to the owner of the print. Uh, I rewrote the credit to name the photographer and listed the owner separately as the lender."
+E23,events,both,2,um an exhibition caption attributed a photograph to the owner of the print uh i rewrote the credit to name the photographer and listed the owner separately as the lender
+E23,events,clipped,1,An exhibition caption attributed a photograph to the owner of the print.
+E24,events,clean,3,Two teams had been allocated the same dressing room for a dance show. I assigned one team to a spare room. I asked each team leader to show me their room on the revised plan.
+E24,events,plain,3,two teams had been allocated the same dressing room for a dance show i assigned one team to a spare room i asked each team leader to show me their room on the revised plan
+E24,events,fillers,3,"Um, Two teams had been allocated the same dressing room for a dance show. Uh, I assigned one team to a spare room. I asked each team leader to show me their room on the revised plan."
+E24,events,both,3,um two teams had been allocated the same dressing room for a dance show uh i assigned one team to a spare room i asked each team leader to show me their room on the revised plan
+E24,events,clipped,2,Two teams had been allocated the same dressing room for a dance show. I assigned one team to a spare room.
+E25,events,clean,4,I heard an echo on the stream during a panel discussion. I muted the spare microphone. I listened to the public feed through headphones for a minute. The echo was gone.
+E25,events,plain,4,i heard an echo on the stream during a panel discussion i muted the spare microphone i listened to the public feed through headphones for a minute the echo was gone
+E25,events,fillers,4,"Um, I heard an echo on the stream during a panel discussion. Uh, I muted the spare microphone. I listened to the public feed through headphones for a minute. The echo was gone."
+E25,events,both,4,um i heard an echo on the stream during a panel discussion uh i muted the spare microphone i listened to the public feed through headphones for a minute the echo was gone
+E25,events,clipped,3,I heard an echo on the stream during a panel discussion. I muted the spare microphone. I listened to the public feed through headphones for a minute.
+O01,operations,clean,0,I like to walk the shop floor before opening. If a price looks odd I would take the tag over to the till and ask someone to scan it with me.
+O01,operations,plain,0,i like to walk the shop floor before opening if a price looks odd i would take the tag over to the till and ask someone to scan it with me
+O01,operations,fillers,0,"Um, I like to walk the shop floor before opening. Uh, If a price looks odd I would take the tag over to the till and ask someone to scan it with me."
+O01,operations,both,0,um i like to walk the shop floor before opening uh if a price looks odd i would take the tag over to the till and ask someone to scan it with me
+O01,operations,repeat,0,I like to walk the shop floor before opening. If a price looks odd I would take the tag over to the till and ask someone to scan it with me.
+O02,operations,clean,1,I used to spend most mornings at the loading bay. We had two carriers with very similar names. One Friday I noticed that the afternoon pickup sheet listed the wrong carrier for a pallet of lamps.
+O02,operations,plain,1,i used to spend most mornings at the loading bay we had two carriers with very similar names one friday i noticed that the afternoon pickup sheet listed the wrong carrier for a pallet of lamps
+O02,operations,fillers,1,"Um, I used to spend most mornings at the loading bay. Uh, We had two carriers with very similar names. One Friday I noticed that the afternoon pickup sheet listed the wrong carrier for a pallet of lamps."
+O02,operations,both,1,um i used to spend most mornings at the loading bay uh we had two carriers with very similar names one friday i noticed that the afternoon pickup sheet listed the wrong carrier for a pallet of lamps
+O02,operations,clipped,0,I used to spend most mornings at the loading bay. We had two carriers with very similar names.
+O02,operations,repeat,1,I used to spend most mornings at the loading bay. We had two carriers with very similar names. One Friday I noticed that the afternoon pickup sheet listed the wrong carrier for a pallet of lamps.
+O03,operations,clean,2,A guest had been charged for breakfast on a day when the dining room was closed. I took that charge off the bill and printed a fresh copy for the guest.
+O03,operations,plain,2,a guest had been charged for breakfast on a day when the dining room was closed i took that charge off the bill and printed a fresh copy for the guest
+O03,operations,fillers,2,"Um, A guest had been charged for breakfast on a day when the dining room was closed. Uh, I took that charge off the bill and printed a fresh copy for the guest."
+O03,operations,both,2,um a guest had been charged for breakfast on a day when the dining room was closed uh i took that charge off the bill and printed a fresh copy for the guest
+O03,operations,clipped,1,A guest had been charged for breakfast on a day when the dining room was closed.
+O03,operations,repeat,2,A guest had been charged for breakfast on a day when the dining room was closed. I took that charge off the bill and printed a fresh copy for the guest.
+O04,operations,clean,3,I spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf. Before my break I measured one belt from each open carton against the width on its shelf label.
+O04,operations,plain,3,i spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf before my break i measured one belt from each open carton against the width on its shelf label
+O04,operations,fillers,3,"Um, I spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf. Uh, Before my break I measured one belt from each open carton against the width on its shelf label."
+O04,operations,both,3,um i spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf uh before my break i measured one belt from each open carton against the width on its shelf label
+O04,operations,clipped,2,I spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf.
+O04,operations,repeat,3,I spotted a carton of narrow belts in the wide belt bin and moved it to the right shelf. Before my break I measured one belt from each open carton against the width on its shelf label.
+O05,operations,clean,4,At closing time I saw that we had recorded a cash sale twice. I voided the duplicate entry. Then I counted the drawer and compared it with the till report. Both totals came to eighty pounds.
+O05,operations,plain,4,at closing time i saw that we had recorded a cash sale twice i voided the duplicate entry then i counted the drawer and compared it with the till report both totals came to eighty pounds
+O05,operations,fillers,4,"Um, At closing time I saw that we had recorded a cash sale twice. Uh, I voided the duplicate entry. Then I counted the drawer and compared it with the till report. Both totals came to eighty pounds."
+O05,operations,both,4,um at closing time i saw that we had recorded a cash sale twice uh i voided the duplicate entry then i counted the drawer and compared it with the till report both totals came to eighty pounds
+O05,operations,clipped,3,At closing time I saw that we had recorded a cash sale twice. I voided the duplicate entry. Then I counted the drawer and compared it with the till report.
+O05,operations,repeat,4,At closing time I saw that we had recorded a cash sale twice. I voided the duplicate entry. Then I counted the drawer and compared it with the till report. Both totals came to eighty pounds.
+O06,operations,clean,0,On a busy dinner shift I try to keep the tickets in order. I would rather ask a server to repeat an order than guess what a crossed out word means.
+O06,operations,plain,0,on a busy dinner shift i try to keep the tickets in order i would rather ask a server to repeat an order than guess what a crossed out word means
+O06,operations,fillers,0,"Um, On a busy dinner shift I try to keep the tickets in order. Uh, I would rather ask a server to repeat an order than guess what a crossed out word means."
+O06,operations,both,0,um on a busy dinner shift i try to keep the tickets in order uh i would rather ask a server to repeat an order than guess what a crossed out word means
+O07,operations,clean,1,The overnight desk was usually quiet enough for me to go through the next day on paper. I remember finding a booking for a family of five in a room that slept three.
+O07,operations,plain,1,the overnight desk was usually quiet enough for me to go through the next day on paper i remember finding a booking for a family of five in a room that slept three
+O07,operations,fillers,1,"Um, The overnight desk was usually quiet enough for me to go through the next day on paper. Uh, I remember finding a booking for a family of five in a room that slept three."
+O07,operations,both,1,um the overnight desk was usually quiet enough for me to go through the next day on paper uh i remember finding a booking for a family of five in a room that slept three
+O07,operations,clipped,0,The overnight desk was usually quiet enough for me to go through the next day on paper.
+O08,operations,clean,2,We had a run of gift baskets going out before a holiday. Halfway through packing I spotted a batch of cards with the old return address. I replaced those cards in every basket on my bench.
+O08,operations,plain,2,we had a run of gift baskets going out before a holiday halfway through packing i spotted a batch of cards with the old return address i replaced those cards in every basket on my bench
+O08,operations,fillers,2,"Um, We had a run of gift baskets going out before a holiday. Uh, Halfway through packing I spotted a batch of cards with the old return address. I replaced those cards in every basket on my bench."
+O08,operations,both,2,um we had a run of gift baskets going out before a holiday uh halfway through packing i spotted a batch of cards with the old return address i replaced those cards in every basket on my bench
+O08,operations,clipped,1,We had a run of gift baskets going out before a holiday. Halfway through packing I spotted a batch of cards with the old return address.
+O09,operations,clean,3,The seating plan put two parties at the same table for lunch. I moved one to a free booth by the window. I went through the booking diary table by table against the revised plan.
+O09,operations,plain,3,the seating plan put two parties at the same table for lunch i moved one to a free booth by the window i went through the booking diary table by table against the revised plan
+O09,operations,fillers,3,"Um, The seating plan put two parties at the same table for lunch. Uh, I moved one to a free booth by the window. I went through the booking diary table by table against the revised plan."
+O09,operations,both,3,um the seating plan put two parties at the same table for lunch uh i moved one to a free booth by the window i went through the booking diary table by table against the revised plan
+O09,operations,clipped,2,The seating plan put two parties at the same table for lunch. I moved one to a free booth by the window.
+O10,operations,clean,4,I found a route sheet that skipped the bakery and put the stop back in. I pulled up the van log after the round. It showed a delivery scan at the bakery just before noon.
+O10,operations,plain,4,i found a route sheet that skipped the bakery and put the stop back in i pulled up the van log after the round it showed a delivery scan at the bakery just before noon
+O10,operations,fillers,4,"Um, I found a route sheet that skipped the bakery and put the stop back in. Uh, I pulled up the van log after the round. It showed a delivery scan at the bakery just before noon."
+O10,operations,both,4,um i found a route sheet that skipped the bakery and put the stop back in uh i pulled up the van log after the round it showed a delivery scan at the bakery just before noon
+O10,operations,clipped,3,I found a route sheet that skipped the bakery and put the stop back in. I pulled up the van log after the round.
+O11,operations,clean,0,"I am quite cautious about handovers. A quick conversation helps, especially if a delivery is still due. I like to leave a written note as well so the next shift has something to go on."
+O11,operations,plain,0,i am quite cautious about handovers a quick conversation helps especially if a delivery is still due i like to leave a written note as well so the next shift has something to go on
+O11,operations,fillers,0,"Um, I am quite cautious about handovers. Uh, A quick conversation helps, especially if a delivery is still due. I like to leave a written note as well so the next shift has something to go on."
+O11,operations,both,0,um i am quite cautious about handovers uh a quick conversation helps especially if a delivery is still due i like to leave a written note as well so the next shift has something to go on
+O12,operations,clean,1,My job at the garden centre involved putting out the seasonal displays. One morning I spotted a whole row of lemon trees with the care instructions for indoor ferns hanging from their branches.
+O12,operations,plain,1,my job at the garden centre involved putting out the seasonal displays one morning i spotted a whole row of lemon trees with the care instructions for indoor ferns hanging from their branches
+O12,operations,fillers,1,"Um, My job at the garden centre involved putting out the seasonal displays. Uh, One morning I spotted a whole row of lemon trees with the care instructions for indoor ferns hanging from their branches."
+O12,operations,both,1,um my job at the garden centre involved putting out the seasonal displays uh one morning i spotted a whole row of lemon trees with the care instructions for indoor ferns hanging from their branches
+O12,operations,clipped,0,My job at the garden centre involved putting out the seasonal displays.
+O13,operations,clean,2,I noticed the laundry crew had been given the towel list from the day before. I picked up the current list at reception and put a copy on each cart.
+O13,operations,plain,2,i noticed the laundry crew had been given the towel list from the day before i picked up the current list at reception and put a copy on each cart
+O13,operations,fillers,2,"Um, I noticed the laundry crew had been given the towel list from the day before. Uh, I picked up the current list at reception and put a copy on each cart."
+O13,operations,both,2,um i noticed the laundry crew had been given the towel list from the day before uh i picked up the current list at reception and put a copy on each cart
+O13,operations,clipped,1,I noticed the laundry crew had been given the towel list from the day before.
+O14,operations,clean,3,One of our weekend discounts was running on Monday morning. I changed the end date in the promotion calendar. At a second checkout I rang up a discounted item to compare its price with the regular shelf price.
+O14,operations,plain,3,one of our weekend discounts was running on monday morning i changed the end date in the promotion calendar at a second checkout i rang up a discounted item to compare its price with the regular shelf price
+O14,operations,fillers,3,"Um, One of our weekend discounts was running on Monday morning. Uh, I changed the end date in the promotion calendar. At a second checkout I rang up a discounted item to compare its price with the regular shelf price."
+O14,operations,both,3,um one of our weekend discounts was running on monday morning uh i changed the end date in the promotion calendar at a second checkout i rang up a discounted item to compare its price with the regular shelf price
+O14,operations,clipped,2,One of our weekend discounts was running on Monday morning. I changed the end date in the promotion calendar.
+O15,operations,clean,4,Two boxes of tea were missing from my stock count because I had skipped a shelf. I added them to the tally. I asked a colleague to count the aisle independently. We each had thirty boxes.
+O15,operations,plain,4,two boxes of tea were missing from my stock count because i had skipped a shelf i added them to the tally i asked a colleague to count the aisle independently we each had thirty boxes
+O15,operations,fillers,4,"Um, Two boxes of tea were missing from my stock count because I had skipped a shelf. Uh, I added them to the tally. I asked a colleague to count the aisle independently. We each had thirty boxes."
+O15,operations,both,4,um two boxes of tea were missing from my stock count because i had skipped a shelf uh i added them to the tally i asked a colleague to count the aisle independently we each had thirty boxes
+O15,operations,clipped,3,Two boxes of tea were missing from my stock count because I had skipped a shelf. I added them to the tally. I asked a colleague to count the aisle independently.
+O16,operations,clean,0,I tend to picture the trip from the warehouse to the customer. If a parcel looked too small for the order I would open it up and count the pieces before sealing it again.
+O16,operations,plain,0,i tend to picture the trip from the warehouse to the customer if a parcel looked too small for the order i would open it up and count the pieces before sealing it again
+O16,operations,fillers,0,"Um, I tend to picture the trip from the warehouse to the customer. Uh, If a parcel looked too small for the order I would open it up and count the pieces before sealing it again."
+O16,operations,both,0,um i tend to picture the trip from the warehouse to the customer uh if a parcel looked too small for the order i would open it up and count the pieces before sealing it again
+O17,operations,clean,1,We rented out bicycles by the hour in summer. I was often the one getting them ready. On a Sunday morning I noticed the hire board showed six available bikes that were actually away for repairs.
+O17,operations,plain,1,we rented out bicycles by the hour in summer i was often the one getting them ready on a sunday morning i noticed the hire board showed six available bikes that were actually away for repairs
+O17,operations,fillers,1,"Um, We rented out bicycles by the hour in summer. Uh, I was often the one getting them ready. On a Sunday morning I noticed the hire board showed six available bikes that were actually away for repairs."
+O17,operations,both,1,um we rented out bicycles by the hour in summer uh i was often the one getting them ready on a sunday morning i noticed the hire board showed six available bikes that were actually away for repairs
+O17,operations,clipped,0,We rented out bicycles by the hour in summer. I was often the one getting them ready.
+O18,operations,clean,2,I was setting up for a banquet when I realised the stage was blocking a service door. I shifted the stage and the front row of chairs towards the opposite wall.
+O18,operations,plain,2,i was setting up for a banquet when i realised the stage was blocking a service door i shifted the stage and the front row of chairs towards the opposite wall
+O18,operations,fillers,2,"Um, I was setting up for a banquet when I realised the stage was blocking a service door. Uh, I shifted the stage and the front row of chairs towards the opposite wall."
+O18,operations,both,2,um i was setting up for a banquet when i realised the stage was blocking a service door uh i shifted the stage and the front row of chairs towards the opposite wall
+O18,operations,clipped,1,I was setting up for a banquet when I realised the stage was blocking a service door.
+O19,operations,clean,3,On the first day of a sale I noticed our online store offered pickup at a branch that had closed. I removed that location from the menu. Then I started a test order and opened the pickup options.
+O19,operations,plain,3,on the first day of a sale i noticed our online store offered pickup at a branch that had closed i removed that location from the menu then i started a test order and opened the pickup options
+O19,operations,fillers,3,"Um, On the first day of a sale I noticed our online store offered pickup at a branch that had closed. Uh, I removed that location from the menu. Then I started a test order and opened the pickup options."
+O19,operations,both,3,um on the first day of a sale i noticed our online store offered pickup at a branch that had closed uh i removed that location from the menu then i started a test order and opened the pickup options
+O19,operations,clipped,2,On the first day of a sale I noticed our online store offered pickup at a branch that had closed. I removed that location from the menu.
+O20,operations,clean,4,I saw the wrong platform number on a coach departure sign. I changed the display at the desk. Outside I compared the sign with the dispatch slip. Both said platform seven.
+O20,operations,plain,4,i saw the wrong platform number on a coach departure sign i changed the display at the desk outside i compared the sign with the dispatch slip both said platform seven
+O20,operations,fillers,4,"Um, I saw the wrong platform number on a coach departure sign. Uh, I changed the display at the desk. Outside I compared the sign with the dispatch slip. Both said platform seven."
+O20,operations,both,4,um i saw the wrong platform number on a coach departure sign uh i changed the display at the desk outside i compared the sign with the dispatch slip both said platform seven
+O20,operations,clipped,3,I saw the wrong platform number on a coach departure sign. I changed the display at the desk. Outside I compared the sign with the dispatch slip.
+O21,operations,clean,0,In a hotel kitchen I would always keep the original order slip handy. A quick look at it before the tray goes upstairs could save everyone a second trip.
+O21,operations,plain,0,in a hotel kitchen i would always keep the original order slip handy a quick look at it before the tray goes upstairs could save everyone a second trip
+O21,operations,fillers,0,"Um, In a hotel kitchen I would always keep the original order slip handy. Uh, A quick look at it before the tray goes upstairs could save everyone a second trip."
+O21,operations,both,0,um in a hotel kitchen i would always keep the original order slip handy uh a quick look at it before the tray goes upstairs could save everyone a second trip
+O22,operations,clean,1,I worked on the desk where people collected parcels after work. There was a separate shelf for returns. Late one evening I found a parcel due for collection that night sitting on the returns shelf.
+O22,operations,plain,1,i worked on the desk where people collected parcels after work there was a separate shelf for returns late one evening i found a parcel due for collection that night sitting on the returns shelf
+O22,operations,fillers,1,"Um, I worked on the desk where people collected parcels after work. Uh, There was a separate shelf for returns. Late one evening I found a parcel due for collection that night sitting on the returns shelf."
+O22,operations,both,1,um i worked on the desk where people collected parcels after work uh there was a separate shelf for returns late one evening i found a parcel due for collection that night sitting on the returns shelf
+O22,operations,clipped,0,I worked on the desk where people collected parcels after work. There was a separate shelf for returns.
+O23,operations,clean,2,We were opening a new counter and I noticed our queue machine was printing the wrong date on our tickets. I reset its clock and restarted the ticket sequence for the morning.
+O23,operations,plain,2,we were opening a new counter and i noticed our queue machine was printing the wrong date on our tickets i reset its clock and restarted the ticket sequence for the morning
+O23,operations,fillers,2,"Um, We were opening a new counter and I noticed our queue machine was printing the wrong date on our tickets. Uh, I reset its clock and restarted the ticket sequence for the morning."
+O23,operations,both,2,um we were opening a new counter and i noticed our queue machine was printing the wrong date on our tickets uh i reset its clock and restarted the ticket sequence for the morning
+O23,operations,clipped,1,We were opening a new counter and I noticed our queue machine was printing the wrong date on our tickets.
+O24,operations,clean,3,When the first cartons came off the line I caught a spelling mistake in the product name. I corrected the print template and ran a sample. I laid the sample beside the approved artwork and read both names letter by letter.
+O24,operations,plain,3,when the first cartons came off the line i caught a spelling mistake in the product name i corrected the print template and ran a sample i laid the sample beside the approved artwork and read both names letter by letter
+O24,operations,fillers,3,"Um, When the first cartons came off the line I caught a spelling mistake in the product name. Uh, I corrected the print template and ran a sample. I laid the sample beside the approved artwork and read both names letter by letter."
+O24,operations,both,3,um when the first cartons came off the line i caught a spelling mistake in the product name uh i corrected the print template and ran a sample i laid the sample beside the approved artwork and read both names letter by letter
+O24,operations,clipped,2,When the first cartons came off the line I caught a spelling mistake in the product name. I corrected the print template and ran a sample.
+O25,operations,clean,4,I spotted a missing shift on the weekend rota and added the porter who had agreed to cover it. I opened the staff app and compared Saturday with the paper roster. Both showed the porter on duty from noon until six.
+O25,operations,plain,4,i spotted a missing shift on the weekend rota and added the porter who had agreed to cover it i opened the staff app and compared saturday with the paper roster both showed the porter on duty from noon until six
+O25,operations,fillers,4,"Um, I spotted a missing shift on the weekend rota and added the porter who had agreed to cover it. Uh, I opened the staff app and compared Saturday with the paper roster. Both showed the porter on duty from noon until six."
+O25,operations,both,4,um i spotted a missing shift on the weekend rota and added the porter who had agreed to cover it uh i opened the staff app and compared saturday with the paper roster both showed the porter on duty from noon until six
+O25,operations,clipped,3,I spotted a missing shift on the weekend rota and added the porter who had agreed to cover it. I opened the staff app and compared Saturday with the paper roster.
+R01,records,clean,0,I like to leave a little time between entering a batch of invoices and going back over them. I tend to read what I expect to see if I rush straight into checking.
+R01,records,plain,0,i like to leave a little time between entering a batch of invoices and going back over them i tend to read what i expect to see if i rush straight into checking
+R01,records,fillers,0,"Um, I like to leave a little time between entering a batch of invoices and going back over them. Uh, I tend to read what I expect to see if I rush straight into checking."
+R01,records,both,0,um i like to leave a little time between entering a batch of invoices and going back over them uh i tend to read what i expect to see if i rush straight into checking
+R01,records,repeat,0,I like to leave a little time between entering a batch of invoices and going back over them. I tend to read what I expect to see if I rush straight into checking.
+R02,records,clean,1,We used to have a separate paper form for overtime on public holidays. One pay day I noticed that the afternoon crew had been paid the ordinary rate for a holiday shift.
+R02,records,plain,1,we used to have a separate paper form for overtime on public holidays one pay day i noticed that the afternoon crew had been paid the ordinary rate for a holiday shift
+R02,records,fillers,1,"Um, We used to have a separate paper form for overtime on public holidays. Uh, One pay day I noticed that the afternoon crew had been paid the ordinary rate for a holiday shift."
+R02,records,both,1,um we used to have a separate paper form for overtime on public holidays uh one pay day i noticed that the afternoon crew had been paid the ordinary rate for a holiday shift
+R02,records,clipped,0,We used to have a separate paper form for overtime on public holidays.
+R02,records,repeat,1,We used to have a separate paper form for overtime on public holidays. One pay day I noticed that the afternoon crew had been paid the ordinary rate for a holiday shift.
+R03,records,clean,2,While booking a visiting speaker I noticed that the calendar showed our meeting at noon in my time zone instead of hers. I changed the time zone on the invitation and sent it out again.
+R03,records,plain,2,while booking a visiting speaker i noticed that the calendar showed our meeting at noon in my time zone instead of hers i changed the time zone on the invitation and sent it out again
+R03,records,fillers,2,"Um, While booking a visiting speaker I noticed that the calendar showed our meeting at noon in my time zone instead of hers. Uh, I changed the time zone on the invitation and sent it out again."
+R03,records,both,2,um while booking a visiting speaker i noticed that the calendar showed our meeting at noon in my time zone instead of hers uh i changed the time zone on the invitation and sent it out again
+R03,records,clipped,1,While booking a visiting speaker I noticed that the calendar showed our meeting at noon in my time zone instead of hers.
+R03,records,repeat,2,While booking a visiting speaker I noticed that the calendar showed our meeting at noon in my time zone instead of hers. I changed the time zone on the invitation and sent it out again.
+R04,records,clean,3,A payment for office furniture had gone into the travel account. I moved it to equipment in the ledger. Then I traced the invoice number through the detailed reports for both accounts.
+R04,records,plain,3,a payment for office furniture had gone into the travel account i moved it to equipment in the ledger then i traced the invoice number through the detailed reports for both accounts
+R04,records,fillers,3,"Um, A payment for office furniture had gone into the travel account. Uh, I moved it to equipment in the ledger. Then I traced the invoice number through the detailed reports for both accounts."
+R04,records,both,3,um a payment for office furniture had gone into the travel account uh i moved it to equipment in the ledger then i traced the invoice number through the detailed reports for both accounts
+R04,records,clipped,2,A payment for office furniture had gone into the travel account. I moved it to equipment in the ledger.
+R04,records,repeat,3,A payment for office furniture had gone into the travel account. I moved it to equipment in the ledger. Then I traced the invoice number through the detailed reports for both accounts.
+R05,records,clean,4,"I found two active files for one tenant. I merged the records and kept the older account number. I searched the register by address and surname. Only one file came up, with all six rent receipts."
+R05,records,plain,4,i found two active files for one tenant i merged the records and kept the older account number i searched the register by address and surname only one file came up with all six rent receipts
+R05,records,fillers,4,"Um, I found two active files for one tenant. Uh, I merged the records and kept the older account number. I searched the register by address and surname. Only one file came up, with all six rent receipts."
+R05,records,both,4,um i found two active files for one tenant uh i merged the records and kept the older account number i searched the register by address and surname only one file came up with all six rent receipts
+R05,records,clipped,3,I found two active files for one tenant. I merged the records and kept the older account number. I searched the register by address and surname.
+R05,records,repeat,4,"I found two active files for one tenant. I merged the records and kept the older account number. I searched the register by address and surname. Only one file came up, with all six rent receipts."
+R06,records,clean,0,"For appointments I prefer a shared calendar to a bunch of messages. If somebody asks me to change a time, I want everyone to be looking at the same information."
+R06,records,plain,0,for appointments i prefer a shared calendar to a bunch of messages if somebody asks me to change a time i want everyone to be looking at the same information
+R06,records,fillers,0,"Um, For appointments I prefer a shared calendar to a bunch of messages. Uh, If somebody asks me to change a time, I want everyone to be looking at the same information."
+R06,records,both,0,um for appointments i prefer a shared calendar to a bunch of messages uh if somebody asks me to change a time i want everyone to be looking at the same information
+R07,records,clean,1,The part of closing the books that takes me longest is dealing with foreign currency. Last spring I found a supplier bill in pounds that our system had recorded as euros.
+R07,records,plain,1,the part of closing the books that takes me longest is dealing with foreign currency last spring i found a supplier bill in pounds that our system had recorded as euros
+R07,records,fillers,1,"Um, The part of closing the books that takes me longest is dealing with foreign currency. Uh, Last spring I found a supplier bill in pounds that our system had recorded as euros."
+R07,records,both,1,um the part of closing the books that takes me longest is dealing with foreign currency uh last spring i found a supplier bill in pounds that our system had recorded as euros
+R07,records,clipped,0,The part of closing the books that takes me longest is dealing with foreign currency.
+R08,records,clean,2,Our pension upload included a former employee who had left before the start of the pay period. I entered the departure date on the payroll record and rebuilt the upload file.
+R08,records,plain,2,our pension upload included a former employee who had left before the start of the pay period i entered the departure date on the payroll record and rebuilt the upload file
+R08,records,fillers,2,"Um, Our pension upload included a former employee who had left before the start of the pay period. Uh, I entered the departure date on the payroll record and rebuilt the upload file."
+R08,records,both,2,um our pension upload included a former employee who had left before the start of the pay period uh i entered the departure date on the payroll record and rebuilt the upload file
+R08,records,clipped,1,Our pension upload included a former employee who had left before the start of the pay period.
+R09,records,clean,3,The training room was booked for two classes on Tuesday morning. I moved my class to the library. Before leaving work I opened the room schedules side by side and checked the times of both sessions.
+R09,records,plain,3,the training room was booked for two classes on tuesday morning i moved my class to the library before leaving work i opened the room schedules side by side and checked the times of both sessions
+R09,records,fillers,3,"Um, The training room was booked for two classes on Tuesday morning. Uh, I moved my class to the library. Before leaving work I opened the room schedules side by side and checked the times of both sessions."
+R09,records,both,3,um the training room was booked for two classes on tuesday morning uh i moved my class to the library before leaving work i opened the room schedules side by side and checked the times of both sessions
+R09,records,clipped,2,The training room was booked for two classes on Tuesday morning. I moved my class to the library.
+R10,records,clean,4,A credit note had increased the amount due. I reversed the entry and posted it as a credit. On paper I subtracted the refund from the original bill. My answer matched the new balance to the cent.
+R10,records,plain,4,a credit note had increased the amount due i reversed the entry and posted it as a credit on paper i subtracted the refund from the original bill my answer matched the new balance to the cent
+R10,records,fillers,4,"Um, A credit note had increased the amount due. Uh, I reversed the entry and posted it as a credit. On paper I subtracted the refund from the original bill. My answer matched the new balance to the cent."
+R10,records,both,4,um a credit note had increased the amount due uh i reversed the entry and posted it as a credit on paper i subtracted the refund from the original bill my answer matched the new balance to the cent
+R10,records,clipped,3,A credit note had increased the amount due. I reversed the entry and posted it as a credit. On paper I subtracted the refund from the original bill.
+R11,records,clean,0,With payroll there is a real person waiting for that money. I would rather ask a supervisor about an unclear time entry than guess just to get through the list faster.
+R11,records,plain,0,with payroll there is a real person waiting for that money i would rather ask a supervisor about an unclear time entry than guess just to get through the list faster
+R11,records,fillers,0,"Um, With payroll there is a real person waiting for that money. Uh, I would rather ask a supervisor about an unclear time entry than guess just to get through the list faster."
+R11,records,both,0,um with payroll there is a real person waiting for that money uh i would rather ask a supervisor about an unclear time entry than guess just to get through the list faster
+R12,records,clean,1,I spent a lot of time in the archive when we moved offices. One afternoon I came across a signed lease extension filed under the building next door.
+R12,records,plain,1,i spent a lot of time in the archive when we moved offices one afternoon i came across a signed lease extension filed under the building next door
+R12,records,fillers,1,"Um, I spent a lot of time in the archive when we moved offices. Uh, One afternoon I came across a signed lease extension filed under the building next door."
+R12,records,both,1,um i spent a lot of time in the archive when we moved offices uh one afternoon i came across a signed lease extension filed under the building next door
+R12,records,clipped,0,I spent a lot of time in the archive when we moved offices.
+R13,records,clean,2,I spotted a decimal point in the wrong place on the mileage rate in our expenses workbook. I replaced the rate in the shared settings sheet and recalculated the outstanding claims.
+R13,records,plain,2,i spotted a decimal point in the wrong place on the mileage rate in our expenses workbook i replaced the rate in the shared settings sheet and recalculated the outstanding claims
+R13,records,fillers,2,"Um, I spotted a decimal point in the wrong place on the mileage rate in our expenses workbook. Uh, I replaced the rate in the shared settings sheet and recalculated the outstanding claims."
+R13,records,both,2,um i spotted a decimal point in the wrong place on the mileage rate in our expenses workbook uh i replaced the rate in the shared settings sheet and recalculated the outstanding claims
+R13,records,clipped,1,I spotted a decimal point in the wrong place on the mileage rate in our expenses workbook.
+R14,records,clean,3,Someone had marked a paid invoice as overdue in our collections list. I applied the unallocated bank receipt to that invoice. I ran the overdue report again and looked up the customer by account number.
+R14,records,plain,3,someone had marked a paid invoice as overdue in our collections list i applied the unallocated bank receipt to that invoice i ran the overdue report again and looked up the customer by account number
+R14,records,fillers,3,"Um, Someone had marked a paid invoice as overdue in our collections list. Uh, I applied the unallocated bank receipt to that invoice. I ran the overdue report again and looked up the customer by account number."
+R14,records,both,3,um someone had marked a paid invoice as overdue in our collections list uh i applied the unallocated bank receipt to that invoice i ran the overdue report again and looked up the customer by account number
+R14,records,clipped,2,Someone had marked a paid invoice as overdue in our collections list. I applied the unallocated bank receipt to that invoice.
+R15,records,clean,4,Our rota gave a receptionist two shifts during approved leave. I assigned both to a relief worker. I compared the published rota with the leave calendar. The receptionist was now free for the entire week.
+R15,records,plain,4,our rota gave a receptionist two shifts during approved leave i assigned both to a relief worker i compared the published rota with the leave calendar the receptionist was now free for the entire week
+R15,records,fillers,4,"Um, Our rota gave a receptionist two shifts during approved leave. Uh, I assigned both to a relief worker. I compared the published rota with the leave calendar. The receptionist was now free for the entire week."
+R15,records,both,4,um our rota gave a receptionist two shifts during approved leave uh i assigned both to a relief worker i compared the published rota with the leave calendar the receptionist was now free for the entire week
+R15,records,clipped,3,Our rota gave a receptionist two shifts during approved leave. I assigned both to a relief worker. I compared the published rota with the leave calendar.
+R16,records,clean,0,"I find filing much easier when everyone uses the same naming rules. If a folder name looked odd to me, I would ask the person who set it up before moving anything."
+R16,records,plain,0,i find filing much easier when everyone uses the same naming rules if a folder name looked odd to me i would ask the person who set it up before moving anything
+R16,records,fillers,0,"Um, I find filing much easier when everyone uses the same naming rules. Uh, If a folder name looked odd to me, I would ask the person who set it up before moving anything."
+R16,records,both,0,um i find filing much easier when everyone uses the same naming rules uh if a folder name looked odd to me i would ask the person who set it up before moving anything
+R17,records,clean,1,I used to put together a small pack of figures for the board each month. In June I saw that the cash forecast still included a loan we had already repaid.
+R17,records,plain,1,i used to put together a small pack of figures for the board each month in june i saw that the cash forecast still included a loan we had already repaid
+R17,records,fillers,1,"Um, I used to put together a small pack of figures for the board each month. Uh, In June I saw that the cash forecast still included a loan we had already repaid."
+R17,records,both,1,um i used to put together a small pack of figures for the board each month uh in june i saw that the cash forecast still included a loan we had already repaid
+R17,records,clipped,0,I used to put together a small pack of figures for the board each month.
+R18,records,clean,2,A recurring calendar invitation for our budget review landed on the first Sunday of each month instead of the first Monday. I edited the recurrence rule for all future meetings.
+R18,records,plain,2,a recurring calendar invitation for our budget review landed on the first sunday of each month instead of the first monday i edited the recurrence rule for all future meetings
+R18,records,fillers,2,"Um, A recurring calendar invitation for our budget review landed on the first Sunday of each month instead of the first Monday. Uh, I edited the recurrence rule for all future meetings."
+R18,records,both,2,um a recurring calendar invitation for our budget review landed on the first sunday of each month instead of the first monday uh i edited the recurrence rule for all future meetings
+R18,records,clipped,1,A recurring calendar invitation for our budget review landed on the first Sunday of each month instead of the first Monday.
+R19,records,clean,3,I noticed that a new starter had been charged a full month for a parking pass issued halfway through the month. I prorated the deduction. I then counted the eligible days on the access log and worked out the charge by hand.
+R19,records,plain,3,i noticed that a new starter had been charged a full month for a parking pass issued halfway through the month i prorated the deduction i then counted the eligible days on the access log and worked out the charge by hand
+R19,records,fillers,3,"Um, I noticed that a new starter had been charged a full month for a parking pass issued halfway through the month. Uh, I prorated the deduction. I then counted the eligible days on the access log and worked out the charge by hand."
+R19,records,both,3,um i noticed that a new starter had been charged a full month for a parking pass issued halfway through the month uh i prorated the deduction i then counted the eligible days on the access log and worked out the charge by hand
+R19,records,clipped,2,I noticed that a new starter had been charged a full month for a parking pass issued halfway through the month. I prorated the deduction.
+R20,records,clean,4,A spreadsheet total skipped the last row of donations. I extended the formula. I added up the paper receipts separately and compared the two figures. Both came to eight hundred pounds.
+R20,records,plain,4,a spreadsheet total skipped the last row of donations i extended the formula i added up the paper receipts separately and compared the two figures both came to eight hundred pounds
+R20,records,fillers,4,"Um, A spreadsheet total skipped the last row of donations. Uh, I extended the formula. I added up the paper receipts separately and compared the two figures. Both came to eight hundred pounds."
+R20,records,both,4,um a spreadsheet total skipped the last row of donations uh i extended the formula i added up the paper receipts separately and compared the two figures both came to eight hundred pounds
+R20,records,clipped,3,A spreadsheet total skipped the last row of donations. I extended the formula. I added up the paper receipts separately and compared the two figures.
+R21,records,clean,0,When I work on a budget I try to keep the assumptions close to the figures. That way a colleague can follow my reasoning without having to dig through old emails.
+R21,records,plain,0,when i work on a budget i try to keep the assumptions close to the figures that way a colleague can follow my reasoning without having to dig through old emails
+R21,records,fillers,0,"Um, When I work on a budget I try to keep the assumptions close to the figures. Uh, That way a colleague can follow my reasoning without having to dig through old emails."
+R21,records,both,0,um when i work on a budget i try to keep the assumptions close to the figures uh that way a colleague can follow my reasoning without having to dig through old emails
+R22,records,clean,1,People often ask me about their remaining holiday allowance towards the end of the year. In November I noticed that a colleague had lost two days of leave for a single absence.
+R22,records,plain,1,people often ask me about their remaining holiday allowance towards the end of the year in november i noticed that a colleague had lost two days of leave for a single absence
+R22,records,fillers,1,"Um, People often ask me about their remaining holiday allowance towards the end of the year. Uh, In November I noticed that a colleague had lost two days of leave for a single absence."
+R22,records,both,1,um people often ask me about their remaining holiday allowance towards the end of the year uh in november i noticed that a colleague had lost two days of leave for a single absence
+R22,records,clipped,0,People often ask me about their remaining holiday allowance towards the end of the year.
+R23,records,clean,2,I found that a batch of renewal letters carried the postal addresses from our old client list. I linked the letter template to the current register and generated a fresh batch.
+R23,records,plain,2,i found that a batch of renewal letters carried the postal addresses from our old client list i linked the letter template to the current register and generated a fresh batch
+R23,records,fillers,2,"Um, I found that a batch of renewal letters carried the postal addresses from our old client list. Uh, I linked the letter template to the current register and generated a fresh batch."
+R23,records,both,2,um i found that a batch of renewal letters carried the postal addresses from our old client list uh i linked the letter template to the current register and generated a fresh batch
+R23,records,clipped,1,I found that a batch of renewal letters carried the postal addresses from our old client list.
+R24,records,clean,3,We had counted transfers between our own bank accounts as sales in the quarterly summary. I excluded internal transfers from the sales formula. I compared the revised monthly figures with the sales journal.
+R24,records,plain,3,we had counted transfers between our own bank accounts as sales in the quarterly summary i excluded internal transfers from the sales formula i compared the revised monthly figures with the sales journal
+R24,records,fillers,3,"Um, We had counted transfers between our own bank accounts as sales in the quarterly summary. Uh, I excluded internal transfers from the sales formula. I compared the revised monthly figures with the sales journal."
+R24,records,both,3,um we had counted transfers between our own bank accounts as sales in the quarterly summary uh i excluded internal transfers from the sales formula i compared the revised monthly figures with the sales journal
+R24,records,clipped,2,We had counted transfers between our own bank accounts as sales in the quarterly summary. I excluded internal transfers from the sales formula.
+R25,records,clean,4,I noticed that our appointment list had dropped the late afternoon bookings. I removed a time filter from the export. I checked each booking reference against the diary. All nine afternoon appointments were on the new list.
+R25,records,plain,4,i noticed that our appointment list had dropped the late afternoon bookings i removed a time filter from the export i checked each booking reference against the diary all nine afternoon appointments were on the new list
+R25,records,fillers,4,"Um, I noticed that our appointment list had dropped the late afternoon bookings. Uh, I removed a time filter from the export. I checked each booking reference against the diary. All nine afternoon appointments were on the new list."
+R25,records,both,4,um i noticed that our appointment list had dropped the late afternoon bookings uh i removed a time filter from the export i checked each booking reference against the diary all nine afternoon appointments were on the new list
+R25,records,clipped,3,I noticed that our appointment list had dropped the late afternoon bookings. I removed a time filter from the export. I checked each booking reference against the diary.

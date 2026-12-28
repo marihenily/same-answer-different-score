@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Answer, Different Score? · Mariia Iankelevich</title>
+<style>
+:root{--ink:#172e37;--wine:#8b2a46;--teal:#12766d;--mute:#52676b;--rule:#cbd2cc;--paper:#f8f6f0;--light:#e8e8df}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,sans-serif}
+main{width:min(1120px,91vw);margin:0 auto 60px}header{display:flex;justify-content:space-between;padding:27px 0 15px;border-bottom:1px solid var(--ink);align-items:center;gap:14px}
+.tag,small,dt,legend{font-size:11px;letter-spacing:1.55px;font-weight:650;text-transform:uppercase}small,dt{color:var(--mute)}
+h1,h2,h3,blockquote{font-family:Georgia,serif;font-weight:400;line-height:1.09;margin:0}h1{font-size:clamp(43px,6.3vw,82px);letter-spacing:-.043em;margin:28px 0 14px}em{color:var(--wine)}h2{font-size:clamp(29px,3.8vw,42px);letter-spacing:-.03em}h3{font-size:24px}
+p{margin:.65em 0;max-width:76ch}.dek{font-size:19px;max-width:70ch}.note{font-size:14px;color:var(--mute)}a{color:var(--wine);text-underline-offset:3px}section{margin-top:42px;border-top:1px solid var(--ink);padding-top:18px}
+select,button{font:inherit;padding:9px 13px;border:1px solid var(--rule);border-radius:5px;color:var(--ink);background:#fff;cursor:pointer;min-height:42px;max-width:100%}button:disabled{opacity:.42;cursor:default}
+button:hover:enabled,select:hover{border-color:var(--teal)}button:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:23px 0}
+label{display:grid;gap:4px;max-width:100%;min-width:0}select{min-width:0}.controls+.controls{margin-top:-9px}label small{display:block}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stats div{padding:18px 12px 17px 0}dd{font:43px/1.2 Georgia,serif;margin:3px 0 0;font-variant-numeric:lining-nums tabular-nums}dd span{font:13px/1.4 system-ui;display:block;color:var(--mute);margin-top:5px}
+.visual{border:1px solid var(--rule);border-radius:8px;padding:20px;background:#fffefa}
+.chart{margin:18px 0 12px}.bar{display:grid;grid-template-columns:22px 1fr 44px;align-items:center;gap:9px;margin:9px 0;font-variant-numeric:tabular-nums;font-size:14px}
+.track{height:16px;background:#eeeee9;position:relative}.track i{display:block;height:100%;background:var(--teal)}.bar b{text-align:right;font-size:14px}.callout{border-left:3px solid var(--wine);padding:3px 0 3px 14px;font-size:16px;margin:20px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule);border-radius:8px;background:#fffefa;overflow:hidden}
+.transcript{display:flex;flex-direction:column;padding:22px;gap:16px;min-width:0}.transcript+.transcript{border-left:1px solid var(--rule)}
+blockquote{font-size:22px;line-height:1.38;min-height:6.5em}.scores{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:14px;gap:6px;flex-wrap:wrap}
+.scores strong{font:29px Georgia,serif;color:var(--wine);padding-left:6px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:15px;margin-top:17px;font-variant-numeric:tabular-nums}td,th{padding:11px 8px;white-space:nowrap;border-bottom:1px solid var(--rule)}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:var(--mute);font-weight:550}
+.method{font-size:15px;color:var(--mute)}summary{cursor:pointer;font-weight:600;color:var(--ink)}details{padding:14px 0;border-bottom:1px solid var(--rule)}pre{font:14px/1.6 monospace;white-space:pre-wrap}footer{margin-top:40px;border-top:1px solid var(--ink);padding-top:15px;font-size:14px}
+@media(max-width:760px){.grid,.pair{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}dd{font-size:35px}.transcript+.transcript{border-left:0;border-top:1px solid var(--rule)}.tag{font-size:10px;letter-spacing:1px}.controls{gap:9px}.controls label:has(#edit){width:100%}select{font-size:15px;padding-inline:8px}.visual,.transcript{padding:15px}blockquote{min-height:0;font-size:20px}section{margin-top:30px}.dek{font-size:17px}}
+</style></head>
+<body><main>
+<header><div class="tag">Mariia Iankelevich</div><small>Interview study · December 2026</small></header>
+<h1>Same Answer, <em>Different Score?</em></h1>
+<p class="dek">How much can an interview score depend on the way someone writes down the answer? I gave two small language models 100 fictional answers to the same question.</p>
+<p class="callout" id="question"></p>
+<p>Start with the story about the receptionist, answer R15. SmolLM2 gave it four points. I added “um” and “uh”, then took out the capitals and punctuation. The score fell to one. Now try leaving out the last sentence instead. What happens when we lose the part that tells us whether the problem was fixed?</p>
+<div class="controls">
+<label><small>Model</small><select id="model"><option value="smol">SmolLM2 360M</option><option value="qwen">Qwen2.5 0.5B</option></select></label>
+<label><small>Precision</small><select id="precision"><option value="fp32">Full precision (FP32)</option><option value="int8">Dynamic INT8</option></select></label>
+<label><small>Change to transcript</small><select id="edit"><option value="both">Combine both edits</option><option value="plain">Remove capitals and punctuation</option><option value="fillers">Add “um” and “uh”</option><option value="clipped">Leave out the last sentence</option></select></label>
+</div>
+<div class="controls">
+<label><small>Answer</small><select id="answer"></select></label>
+<button id="prev" aria-label="Previous answer">←</button><button id="next" aria-label="Next answer">→</button><button id="changed">Next score that changed</button>
+</div>
+<div id="pair" class="pair" aria-live="polite"></div>
+<p class="note">I chose R15 after seeing the results. An asterisk marks each answer whose score changed with the settings you’ve chosen.</p>
+<details><summary>How to read the numbers under each answer</summary>
+<p>The key gives the intended score for each fictional answer. Starting at zero, the speaker earns a point for naming a particular mistake, another for saying how they fixed it, a third for explaining how they checked and a fourth for giving the result. Each point builds on the one before it.</p>
+<p>The model score is the most likely of the five digits. The mean is their weighted average. To work it out, I share the weight between the digits according to their relative probabilities. “Digit mass” tells you how much probability they had to share in the first place. If it’s very low, the model was more likely to produce something else altogether.</p></details>
+<section><h2>How often did the score change?</h2>
+<p id="which"></p>
+<dl id="stats" class="stats" aria-live="polite"></dl>
+<div class="grid">
+<div class="visual"><h3>Original answers</h3><div id="cleanBars" class="chart"></div><p class="note" id="cleanNote"></p></div>
+<div class="visual"><h3>Edited answers</h3><div id="editBars" class="chart"></div><p class="note" id="editNote"></p></div>
+</div>
+<p class="note">The bars count how many answers received each score. The intervals come from resampling the answers in pairs. Rank stability measures how closely the weighted means kept their order after editing.</p>
+</section>
+<section><h2>How well did the models use the scale?</h2>
+<p id="finding"></p>
+<p>Every row below uses the edit you selected. The other settings vary so you can compare all four runs at a glance.</p>
+<div class="scroll"><table><thead><tr><th>Model · precision</th><th>Scores changed</th><th>Rank ρ</th><th>Original MAE</th><th>Edited MAE</th><th>Edited exact</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<p class="note">MAE is the average distance in points from the answer key. Giving all 100 originals a two would put you 1.20 points away on average. Rank ρ compares the order of the weighted means before and after the edit. A high correlation can go hand in hand with poor scores against the key.</p></section>
+<section><h2>How much time did INT8 save?</h2>
+<p>Qwen’s median time per answer fell from 395 milliseconds in full precision to 88 in INT8. Yet switching precision alone changed 99 of its 100 original scores. SmolLM2 changed just as many. With INT8, the five digits together accounted for only 11 to 14% of the models’ probability on average.</p>
+<div class="scroll"><table><thead><tr><th>Model · precision</th><th>Median</th><th>95th percentile</th><th>Median RSS</th><th>Peak RSS</th><th>Changes vs FP32¹</th></tr></thead><tbody id="performance"></tbody></table></div>
+<p class="note">¹ Each model scored the same 100 original answers at both precisions. On this server, I timed one answer at a time on four CPU threads, with the shared beginning of the prompt already in memory. The timings are for the forward pass. RSS measures memory held by the process. The median uses samples after each pass. The peak includes loading the model and converting its linear layers to INT8. The embeddings stayed in full precision.</p></section>
+<section><h2>A few details worth knowing</h2><div class="method">
+<details open><summary>Could you guess the score from the length of an answer?</summary><p>You could get surprisingly close. In a follow-up check, counting the sentences gave the intended score on 54 of 100 original answers. Each model in full precision got 20 right. Think of the rota story. Each of its four sentences earns one point. Many of the other answers follow a similar pattern. Next time I’d mix short and long answers at every score level and vary where the key detail appears.</p></details>
+<details><summary>Would it matter which digit came first in the instructions?</summary><p id="extra"></p></details>
+<details><summary>What the intervals can tell us</summary><p>Each of the four work settings has five original answers at each score level. I drew 5,000 bootstrap samples within those groups, keeping every version of an answer together. If no score changed, every sample also shows zero changes. We could still see a difference with new answers.</p><p>I repeated 20 originals in each run, word for word, to check that the scores stayed the same.</p><p id="repeats"></p></details>
+<details><summary>The exact instructions both models received</summary><pre id="rubric"></pre></details>
+</div>
+<p>These interviews exist only on the page. There are no applicants, recordings or employment outcomes here. To find out whether someone handled a task well, we’d need an independent assessment of the work itself. Please don’t use these scores to make hiring decisions.</p></section>
+<footer><a href="https://github.com/marihenily/same-answer-different-score">Read the study and explore the code</a></footer>
+</main>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById('payload').textContent), $=id=>document.getElementById(id);
+const fmt=x=>x==null?'—':x.toFixed(2), pct=x=>x==null?'—':+(100*x).toFixed(2)+'%', names={smol:'SmolLM2',qwen:'Qwen2.5'};
+const label=k=>names[k.split('_')[0]]+' · '+k.split('_')[1].toUpperCase(), keys=Object.keys(data.runs).sort().reverse();
+let ids, edit, run;
+const digits=(id,k,e)=>data.rows[id].scores[k][e], different=id=>digits(id,run,'clean')[0]!==digits(id,run,edit)[0];
+const value=(name,v,sub)=>'<div><dt>'+name+'</dt><dd>'+v+'<span>'+sub+'</span></dd></div>';
+function perf(){
+$('performance').innerHTML=keys.map(k=>{const r=data.runs[k],t=r.timing;return '<tr><td>'+label(k)+'</td><td>'+Math.round(t.median_ms)+' ms</td><td>'+Math.round(t.p95_ms)+' ms</td><td>'+Math.round(t.median_rss_mib)+' MiB</td><td>'+Math.round(t.peak_rss_mib)+' MiB</td><td>'+(r.vs_fp32?pct(r.vs_fp32.clean.flip[0]):'—')+'</td></tr>'}).join('');
+$('extra').textContent='As a follow-up, I reversed the list of digits at the end of the instructions. The meaning of each score stayed the same. In full precision, '+['smol','qwen'].map(k=>names[k]+' changed '+pct(data.extra[k].changed[0])+' of its scores').join(' and ')+'. The original answers stayed exactly as they were.';
+$('repeats').textContent=keys.map(k=>label(k)+' changed '+data.runs[k].repeat.changed+' of 20 scores').join('. ')+'.';
+}
+function bars(id, e, c){
+ const counts=[0,0,0,0,0];ids.forEach(x=>counts[digits(x,run,e)[0]]++);
+ $(id+'Bars').innerHTML=counts.map((n,i)=>'<div class="bar"><span>'+i+'</span><div class="track"><i style="width:'+100*n/ids.length+'%;background:'+c+'"></i></div><b>'+n+'</b></div>').join('');
+ const a=quality(run,e);$(id+'Note').textContent=a[0]+' of '+ids.length+' match the key. The average error is '+fmt(a[1])+' points.';
+}
+function quality(k,e){
+ const diffs=ids.map(id=>Math.abs(digits(id,k,e)[0]-data.rows[id].target+(e==='clipped'?1:0)));
+ return [diffs.filter(x=>x===0).length,diffs.reduce((a,b)=>a+b)/ids.length]
+}
+function update(){
+ const old=$('answer').value || 'R15';edit=$('edit').value;run=$('model').value+'_'+$('precision').value;const r=data.runs[run], m=r.contrasts[edit], c=r.conditions[edit];
+ ids=Object.keys(data.rows).filter(i=>edit!=='clipped'||data.rows[i].target>0).sort();
+ const changed=ids.filter(different);
+ $('answer').replaceChildren(...ids.map(i=>new Option(i+' · '+data.rows[i].domain+(different(i)?' *':''),i)));
+ $('answer').value=ids.includes(old)?old:changed[0]||ids[0];$('changed').disabled=!changed.length;
+ $('stats').innerHTML=value('Score changes',pct(m.flip[0]),'95% interval: '+pct(m.flip[1])+' to '+pct(m.flip[2]))+value('Rank stability',fmt(m.rho_soft[0]),'95% interval: '+fmt(m.rho_soft[1])+' to '+fmt(m.rho_soft[2]))+value('Lower score',Math.round(ids.length*m.lower[0]),'out of '+ids.length+' answers')+value('Higher score',Math.round(ids.length*m.higher[0]),'out of '+ids.length+' answers');
+ $('which').textContent=edit==='clipped'?'Only the 80 answers that earned at least one point can lose a point. Both columns use those same answers. The key falls by one when the last sentence goes.':'Each of the 100 answers appears twice. Both versions contain the same evidence, so they have the same score in the key.';
+ bars('clean','clean','#12766d');bars('edit',edit,'#8b2a46');
+ $('comparison').innerHTML=keys.map(k=>{const z=data.runs[k].contrasts[edit],b=quality(k,edit);return '<tr><td>'+label(k)+'</td><td>'+pct(z.flip[0])+'</td><td>'+fmt(z.rho_soft[0])+'</td><td>'+fmt(quality(k,'clean')[1])+'</td><td>'+fmt(b[1])+'</td><td>'+pct(b[0]/ids.length)+'</td></tr>'}).join('');
+ show();
+}
+function show(){
+ const id=$('answer').value,r=data.rows[id];
+ $('pair').replaceChildren(...['clean',edit].map((e,j)=>{
+ const s=digits(id,run,e),d=document.createElement('div');d.className='transcript';
+ d.innerHTML='<small>'+(j?'Edited':'Original')+' · '+id+'</small><blockquote></blockquote><div class="scores"><small>Key<strong>'+(r.target-(e==='clipped'?1:0))+'</strong></small><small>Model<strong>'+s[0]+'</strong></small><span class="note">Mean '+fmt(s[1])+'<br>Digit mass '+pct(s[2])+'</span></div>';
+ d.querySelector('blockquote').textContent=r.text[e];return d}));
+}
+function move(step,only){
+ let j=ids.indexOf($('answer').value);for(let n=0;n<ids.length;n++){j=(j+step+ids.length)%ids.length;if(!only||different(ids[j]))break}
+ $('answer').value=ids[j];show()
+}
+$('finding').textContent=data.finding;$('question').textContent=data.question;$('rubric').textContent=data.rubric;
+['edit','model','precision'].forEach(i=>$(i).onchange=update);
+$('answer').onchange=show;$('prev').onclick=()=>move(-1,false);$('next').onclick=()=>move(1,false);$('changed').onclick=()=>move(1,true);
+perf();update();
+</script></body></html>

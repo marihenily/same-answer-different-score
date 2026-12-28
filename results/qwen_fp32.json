@@ -1,0 +1,31 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "precision": "fp32",
+  "input_sha256": "0e48417a131022eb5d08559191590b770c4755ab2c5ffc9a511e0a589c1c2352",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.3",
+  "python": "3.12.16",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "threads": 4,
+  "os": "Linux",
+  "attention": "sdpa",
+  "digits": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "shared_prefix_tokens": 162,
+  "batch": 1,
+  "warmups": 3,
+  "items": 500,
+  "quantized_linear_layers": 0,
+  "load_seconds": 3.017,
+  "conversion_seconds": 0.0,
+  "loop_seconds": 207.861,
+  "peak_rss_mib": 3197.57,
+  "median_rss_mib": 2292.79,
+  "median_ms": 395.0271
+}

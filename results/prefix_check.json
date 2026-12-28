@@ -1,0 +1,54 @@
+{
+  "qwen_fp32": {
+    "n": 20,
+    "changed": 0,
+    "counts": [
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    "mean_mass_full": 0.9988436252475926,
+    "mean_mass_cached": 0.9988436166001982
+  },
+  "qwen_int8": {
+    "n": 20,
+    "changed": 11,
+    "counts": [
+      10,
+      9,
+      0,
+      0,
+      1
+    ],
+    "mean_mass_full": 0.025707025360750146,
+    "mean_mass_cached": 0.15537238725324484
+  },
+  "smol_fp32": {
+    "n": 20,
+    "changed": 0,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      20
+    ],
+    "mean_mass_full": 0.769399785419556,
+    "mean_mass_cached": 0.7694000441321118
+  },
+  "smol_int8": {
+    "n": 20,
+    "changed": 2,
+    "counts": [
+      1,
+      18,
+      1,
+      0,
+      0
+    ],
+    "mean_mass_full": 0.035014440764171664,
+    "mean_mass_cached": 0.11898576059646895
+  }
+}

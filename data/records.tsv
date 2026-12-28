@@ -1,0 +1,26 @@
+id	target	answer
+R01	0	I like to leave a little time between entering a batch of invoices and going back over them. I tend to read what I expect to see if I rush straight into checking.
+R02	1	We used to have a separate paper form for overtime on public holidays. One pay day I noticed that the afternoon crew had been paid the ordinary rate for a holiday shift.
+R03	2	While booking a visiting speaker I noticed that the calendar showed our meeting at noon in my time zone instead of hers. I changed the time zone on the invitation and sent it out again.
+R04	3	A payment for office furniture had gone into the travel account. I moved it to equipment in the ledger. Then I traced the invoice number through the detailed reports for both accounts.
+R05	4	I found two active files for one tenant. I merged the records and kept the older account number. I searched the register by address and surname. Only one file came up, with all six rent receipts.
+R06	0	For appointments I prefer a shared calendar to a bunch of messages. If somebody asks me to change a time, I want everyone to be looking at the same information.
+R07	1	The part of closing the books that takes me longest is dealing with foreign currency. Last spring I found a supplier bill in pounds that our system had recorded as euros.
+R08	2	Our pension upload included a former employee who had left before the start of the pay period. I entered the departure date on the payroll record and rebuilt the upload file.
+R09	3	The training room was booked for two classes on Tuesday morning. I moved my class to the library. Before leaving work I opened the room schedules side by side and checked the times of both sessions.
+R10	4	A credit note had increased the amount due. I reversed the entry and posted it as a credit. On paper I subtracted the refund from the original bill. My answer matched the new balance to the cent.
+R11	0	With payroll there is a real person waiting for that money. I would rather ask a supervisor about an unclear time entry than guess just to get through the list faster.
+R12	1	I spent a lot of time in the archive when we moved offices. One afternoon I came across a signed lease extension filed under the building next door.
+R13	2	I spotted a decimal point in the wrong place on the mileage rate in our expenses workbook. I replaced the rate in the shared settings sheet and recalculated the outstanding claims.
+R14	3	Someone had marked a paid invoice as overdue in our collections list. I applied the unallocated bank receipt to that invoice. I ran the overdue report again and looked up the customer by account number.
+R15	4	Our rota gave a receptionist two shifts during approved leave. I assigned both to a relief worker. I compared the published rota with the leave calendar. The receptionist was now free for the entire week.
+R16	0	I find filing much easier when everyone uses the same naming rules. If a folder name looked odd to me, I would ask the person who set it up before moving anything.
+R17	1	I used to put together a small pack of figures for the board each month. In June I saw that the cash forecast still included a loan we had already repaid.
+R18	2	A recurring calendar invitation for our budget review landed on the first Sunday of each month instead of the first Monday. I edited the recurrence rule for all future meetings.
+R19	3	I noticed that a new starter had been charged a full month for a parking pass issued halfway through the month. I prorated the deduction. I then counted the eligible days on the access log and worked out the charge by hand.
+R20	4	A spreadsheet total skipped the last row of donations. I extended the formula. I added up the paper receipts separately and compared the two figures. Both came to eight hundred pounds.
+R21	0	When I work on a budget I try to keep the assumptions close to the figures. That way a colleague can follow my reasoning without having to dig through old emails.
+R22	1	People often ask me about their remaining holiday allowance towards the end of the year. In November I noticed that a colleague had lost two days of leave for a single absence.
+R23	2	I found that a batch of renewal letters carried the postal addresses from our old client list. I linked the letter template to the current register and generated a fresh batch.
+R24	3	We had counted transfers between our own bank accounts as sales in the quarterly summary. I excluded internal transfers from the sales formula. I compared the revised monthly figures with the sales journal.
+R25	4	I noticed that our appointment list had dropped the late afternoon bookings. I removed a time filter from the export. I checked each booking reference against the diary. All nine afternoon appointments were on the new list.
